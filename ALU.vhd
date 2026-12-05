@@ -12,7 +12,6 @@ entity ALU is
 	rd : out std_logic_vector(127 downto 0);	
 	wr_en : out std_logic;
 	reg_des : out std_logic_vector(4 downto 0)
-	
 	);				   
 	
 end entity ALU; 
